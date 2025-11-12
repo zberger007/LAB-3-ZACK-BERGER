@@ -5,3 +5,4 @@ This project is a SwiftUI app created for Lab 3. It explores how to use state, g
 
 The goal of this lab is to learn how SwiftUI connects layout and data to create interactive designs. It also demonstrates version control using GitHub for teamwork and tracking progress.
 
+SEE VIDEO HERE: https://drive.google.com/file/d/1FCHE8piXWXfFGE7QH7HIWYyp8H8CFjU0/view?usp=drivesdk
